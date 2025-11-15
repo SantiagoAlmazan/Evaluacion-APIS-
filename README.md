@@ -117,6 +117,7 @@ El servidor iniciará en:
 -   **Endpoint:** /medicos\
 -   **Resultado esperado:** Lista completa\
 -   **Estado esperado:** 200
+-   
 
 ### Caso 2: Buscar por ID
 
@@ -176,4 +177,123 @@ El servidor iniciará en:
     "telefono": "6645558899"
   }
 ]
-```
+
+### citas.json
+[
+  {
+    "id": "C001",
+    "pacienteId": "P001",
+    "doctorId": "D001",
+    "fecha": "2025-11-10",
+    "hora": "10:00",
+    "motivo": "Revisión general",
+    "estado": "cancelada"
+  },
+  {
+    "id": "C002",
+    "pacienteId": "P003",
+    "doctorId": "D001",
+    "fecha": "2025-11-18",
+    "hora": "10:00",
+    "motivo": "Revisión general",
+    "estado": "cancelada"
+  },
+  {
+    "id": "C003",
+    "pacienteId": "P004",
+    "doctorId": "D001",
+    "fecha": "2025-11-18",
+    "hora": "11:00",
+    "motivo": "Revisión general",
+    "estado": "cancelada"
+  },
+  {
+    "id": "C004",
+    "pacienteId": "P005",
+    "doctorId": "D002",
+    "fecha": "2025-11-18",
+    "hora": "11:00",
+    "motivo": "Revisión general",
+    "estado": "programada"
+  },
+  {
+    "id": "C005",
+    "pacienteId": "P001",
+    "doctorId": "D002",
+    "fecha": "2025-11-19",
+    "hora": "15:00",
+    "motivo": "Revisión general",
+    "estado": "programada"
+  },
+  {
+    "id": "C006",
+    "pacienteId": "P001",
+    "doctorId": "D001",
+    "fecha": "2025-11-18",
+    "hora": "12:00",
+    "motivo": "Revisión general",
+    "estado": "cancelada"
+  },
+  {
+    "id": "C007",
+    "pacienteId": "P004",
+    "doctorId": "D001",
+    "fecha": "2025-11-18",
+    "hora": "14:00",
+    "motivo": "Revisión general",
+    "estado": "programada"
+  }
+]
+
+### pacientes.json
+
+[
+  {
+    "id": "P001",
+    "nombre": "María González",
+    "edad": 35,
+    "telefono": "555-0101",
+    "email": "maria.g@email.com",
+    "fechaRegistro": "2025-01-15"
+  },
+  {
+    "id": "P6F6A",
+    "nombre": "Juan Pérez",
+    "edad": 28,
+    "telefono": "555-4321",
+    "email": "juan.perez@email.com",
+    "fechaRegistro": "2025-11-12"
+  },
+  {
+    "id": "P003",
+    "nombre": "Santiago",
+    "edad": 25,
+    "telefono": "555-6658",
+    "email": "santiago.almazan@email.com",
+    "fechaRegistro": "2025-11-15"
+  },
+  {
+    "id": "P004",
+    "nombre": "Martha",
+    "edad": 30,
+    "telefono": "555-9986",
+    "email": "martha.chavez@email.com",
+    "fechaRegistro": "2025-11-15"
+  },
+  {
+    "id": "P005",
+    "nombre": "Julio",
+    "edad": 30,
+    "telefono": "555-8998",
+    "email": "julito@email.com",
+    "fechaRegistro": "2025-11-15"
+  },
+  {
+    "id": "P006",
+    "nombre": "Julian",
+    "edad": 30,
+    "telefono": "555-89999",
+    "email": "juliansito@email.com",
+    "fechaRegistro": "2025-11-15"
+  }
+]
