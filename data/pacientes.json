@@ -1,0 +1,50 @@
+[
+  {
+    "id": "P001",
+    "nombre": "María González",
+    "edad": 35,
+    "telefono": "555-0101",
+    "email": "maria.g@email.com",
+    "fechaRegistro": "2025-01-15"
+  },
+  {
+    "id": "P6F6A",
+    "nombre": "Juan Pérez",
+    "edad": 28,
+    "telefono": "555-4321",
+    "email": "juan.perez@email.com",
+    "fechaRegistro": "2025-11-12"
+  },
+  {
+    "id": "P003",
+    "nombre": "Santiago",
+    "edad": 25,
+    "telefono": "555-6658",
+    "email": "santiago.almazan@email.com",
+    "fechaRegistro": "2025-11-15"
+  },
+  {
+    "id": "P004",
+    "nombre": "Martha",
+    "edad": 30,
+    "telefono": "555-9986",
+    "email": "martha.chavez@email.com",
+    "fechaRegistro": "2025-11-15"
+  },
+  {
+    "id": "P005",
+    "nombre": "Julio",
+    "edad": 30,
+    "telefono": "555-8998",
+    "email": "julito@email.com",
+    "fechaRegistro": "2025-11-15"
+  },
+  {
+    "id": "P006",
+    "nombre": "Julian",
+    "edad": 30,
+    "telefono": "555-89999",
+    "email": "juliansito@email.com",
+    "fechaRegistro": "2025-11-15"
+  }
+]
